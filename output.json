@@ -1,0 +1,722 @@
+{
+    "欧阳": {
+        "hanviet": "Ōu",
+        "pinyin": "yáng"
+    },
+    "殷": {
+        "hanviet": "yīn",
+        "pinyin": "Ân"
+    },
+    "安": {
+        "hanviet": "ān",
+        "pinyin": "An"
+    },
+    "裴": {
+        "hanviet": "péi",
+        "pinyin": "Bùi"
+    },
+    "贝": {
+        "hanviet": "bèi",
+        "pinyin": "Bối"
+    },
+    "平": {
+        "hanviet": "píng",
+        "pinyin": "Bình"
+    },
+    "鲍": {
+        "hanviet": "bào",
+        "pinyin": "Bao"
+    },
+    "彭": {
+        "hanviet": "péng",
+        "pinyin": "Bành"
+    },
+    "柏": {
+        "hanviet": "bǎi",
+        "pinyin": "Bách"
+    },
+    "白": {
+        "hanviet": "bái",
+        "pinyin": "Bạch"
+    },
+    "边": {
+        "hanviet": "biān",
+        "pinyin": "Biên"
+    },
+    "祝": {
+        "hanviet": "zhù",
+        "pinyin": "Chúc"
+    },
+    "葛": {
+        "hanviet": "gé",
+        "pinyin": "Cát"
+    },
+    "高": {
+        "hanviet": "gāo",
+        "pinyin": "Cao"
+    },
+    "周": {
+        "hanviet": "zhōu",
+        "pinyin": "Châu"
+    },
+    "顾": {
+        "hanviet": "gù",
+        "pinyin": "Cố"
+    },
+    "章": {
+        "hanviet": "zhāng",
+        "pinyin": "Chương"
+    },
+    "姚": {
+        "hanviet": "yáo",
+        "pinyin": "Diêu"
+    },
+    "余": {
+        "hanviet": "yú",
+        "pinyin": "Dư"
+    },
+    "尹": {
+        "hanviet": "yǐn",
+        "pinyin": "Doãn"
+    },
+    "叶": {
+        "hanviet": "yè",
+        "pinyin": "Diệp"
+    },
+    "喻": {
+        "hanviet": "yù",
+        "pinyin": "Dụ"
+    },
+    "杨": {
+        "hanviet": "yáng",
+        "pinyin": "Dương"
+    },
+    "俞": {
+        "hanviet": "yú",
+        "pinyin": "Du"
+    },
+    "丁": {
+        "hanviet": "dīng",
+        "pinyin": "Đinh"
+    },
+    "腾": {
+        "hanviet": "téng",
+        "pinyin": "Đằng"
+    },
+    "杜": {
+        "hanviet": "dù",
+        "pinyin": "Đỗ"
+    },
+    "唐": {
+        "hanviet": "táng",
+        "pinyin": "Đường"
+    },
+    "东方": {
+        "hanviet": "Dōngfāng",
+        "pinyin": "Đông"
+    },
+    "段": {
+        "hanviet": "duàn",
+        "pinyin": "Đoàn"
+    },
+    "桃": {
+        "hanviet": "táo",
+        "pinyin": "Đào"
+    },
+    "邓": {
+        "hanviet": "dèng",
+        "pinyin": "Đặng"
+    },
+    "江": {
+        "hanviet": "jiāng",
+        "pinyin": "Giang"
+    },
+    "郝": {
+        "hanviet": "hǎo",
+        "pinyin": "Hách"
+    },
+    "花": {
+        "hanviet": "huā",
+        "pinyin": "Hoa"
+    },
+    "华": {
+        "hanviet": "huà",
+        "pinyin": "Hoa"
+    },
+    "黄": {
+        "hanviet": "huáng",
+        "pinyin": "Huỳnh,"
+    },
+    "胡": {
+        "hanviet": "hú",
+        "pinyin": "Hồ"
+    },
+    "许": {
+        "hanviet": "xǔ",
+        "pinyin": "Hứa"
+    },
+    "何": {
+        "hanviet": "hé",
+        "pinyin": "Hà"
+    },
+    "韩": {
+        "hanviet": "hán",
+        "pinyin": "Hàn"
+    },
+    "贺": {
+        "hanviet": "hè",
+        "pinyin": "Hạ"
+    },
+    "和": {
+        "hanviet": "hé",
+        "pinyin": "Hòa"
+    },
+    "康": {
+        "hanviet": "kāng",
+        "pinyin": "Khang"
+    },
+    "孔": {
+        "hanviet": "kǒng",
+        "pinyin": "Khổng"
+    },
+    "姜": {
+        "hanviet": "jiāng",
+        "pinyin": "Khương"
+    },
+    "金": {
+        "hanviet": "jīn",
+        "pinyin": "Kim"
+    },
+    "蓝": {
+        "hanviet": "lán",
+        "pinyin": "Lam"
+    },
+    "吕": {
+        "hanviet": "lǚ",
+        "pinyin": "Lã"
+    },
+    "林": {
+        "hanviet": "lín",
+        "pinyin": "Lâm"
+    },
+    "梁": {
+        "hanviet": "liáng",
+        "pinyin": "Lương"
+    },
+    "雷": {
+        "hanviet": "léi",
+        "pinyin": "Lôi"
+    },
+    "黎": {
+        "hanviet": "lí",
+        "pinyin": "Lê"
+    },
+    "刘": {
+        "hanviet": "liú",
+        "pinyin": "Lưu"
+    },
+    "廉": {
+        "hanviet": "lián",
+        "pinyin": "Liêm"
+    },
+    "毛": {
+        "hanviet": "máo",
+        "pinyin": "Mao"
+    },
+    "马": {
+        "hanviet": "mǎ",
+        "pinyin": "Mã"
+    },
+    "梅": {
+        "hanviet": "méi",
+        "pinyin": "Mai"
+    },
+    "莫": {
+        "hanviet": "mò",
+        "pinyin": "Mạc"
+    },
+    "苗": {
+        "hanviet": "miáo",
+        "pinyin": "Miêu"
+    },
+    "孟": {
+        "hanviet": "mèng",
+        "pinyin": "Mạnh"
+    },
+    "米": {
+        "hanviet": "mǐ",
+        "pinyin": "Mễ"
+    },
+    "阮": {
+        "hanviet": "ruǎn",
+        "pinyin": "Nguyễn"
+    },
+    "伍": {
+        "hanviet": "wǔ",
+        "pinyin": "Ngũ"
+    },
+    "吴": {
+        "hanviet": "wú",
+        "pinyin": "Ngô"
+    },
+    "严": {
+        "hanviet": "yán",
+        "pinyin": "Nghiêm"
+    },
+    "元": {
+        "hanviet": "yuán",
+        "pinyin": "Nguyên"
+    },
+    "魏": {
+        "hanviet": "wèi",
+        "pinyin": "Ngụy"
+    },
+    "冯": {
+        "hanviet": "féng",
+        "pinyin": "Phùng"
+    },
+    "凤": {
+        "hanviet": "fèng",
+        "pinyin": "Phượng"
+    },
+    "方": {
+        "hanviet": "fāng",
+        "pinyin": "Phương"
+    },
+    "范": {
+        "hanviet": "fàn",
+        "pinyin": "Phạm"
+    },
+    "酆": {
+        "hanviet": "fēng",
+        "pinyin": "Phong"
+    },
+    "藩": {
+        "hanviet": "fān",
+        "pinyin": "Phan"
+    },
+    "费": {
+        "hanviet": "fèi",
+        "pinyin": "Phí"
+    },
+    "郭": {
+        "hanviet": "guō",
+        "pinyin": "Quách"
+    },
+    "郑": {
+        "hanviet": "zhèng",
+        "pinyin": "Trịnh"
+    },
+    "蔡": {
+        "hanviet": "cài",
+        "pinyin": "Thái"
+    },
+    "水": {
+        "hanviet": "shuǐ",
+        "pinyin": "Thủy"
+    },
+    "钱": {
+        "hanviet": "qián",
+        "pinyin": "Tiền"
+    },
+    "石": {
+        "hanviet": "shí",
+        "pinyin": "Thạch"
+    },
+    "蔣": {
+        "hanviet": "jiǎng",
+        "pinyin": "Tưởng"
+    },
+    "谢": {
+        "hanviet": "xiè",
+        "pinyin": "Trương"
+    },
+    "曾": {
+        "hanviet": "céng",
+        "pinyin": "Tăng"
+    },
+    "宋": {
+        "hanviet": "sòng",
+        "pinyin": "Tống"
+    },
+    "舒": {
+        "hanviet": "shū",
+        "pinyin": "Thư"
+    },
+    "沈": {
+        "hanviet": "shén",
+        "pinyin": "Thẩm"
+    },
+    "苏": {
+        "hanviet": "sū",
+        "pinyin": "Tô"
+    },
+    "齐": {
+        "hanviet": "qí",
+        "pinyin": "Tề"
+    },
+    "陈": {
+        "hanviet": "chén",
+        "pinyin": "Trần"
+    },
+    "赵": {
+        "hanviet": "zhào",
+        "pinyin": "Triệu"
+    },
+    "施": {
+        "hanviet": "shì",
+        "pinyin": "Thi"
+    },
+    "孙": {
+        "hanviet": "sūn",
+        "pinyin": "Tôn"
+    },
+    "秦": {
+        "hanviet": "sín",
+        "pinyin": "Tần"
+    },
+    "云": {
+        "hanviet": "yún",
+        "pinyin": "Vân"
+    },
+    "文": {
+        "hanviet": "wén",
+        "pinyin": "Văn"
+    },
+    "袁": {
+        "hanviet": "yuán",
+        "pinyin": "Viên"
+    },
+    "卫": {
+        "hanviet": "wèi",
+        "pinyin": "Vệ"
+    },
+    "韦": {
+        "hanviet": "wéi",
+        "pinyin": "Vi"
+    },
+    "王": {
+        "hanviet": "wáng",
+        "pinyin": "Vương"
+    },
+    "武": {
+        "hanviet": "wǔ",
+        "pinyin": "Vũ"
+    },
+    "英": {
+        "hanviet": "yīng",
+        "pinyin": "Anh"
+    },
+    "映": {
+        "hanviet": "yìng",
+        "pinyin": "Ánh"
+    },
+    "恩": {
+        "hanviet": "ēn",
+        "pinyin": "Ân"
+    },
+    "百": {
+        "hanviet": "bǎi",
+        "pinyin": "Bách"
+    },
+    "碧": {
+        "hanviet": "bì",
+        "pinyin": "Bích"
+    },
+    "伯": {
+        "hanviet": "bó",
+        "pinyin": "Bá"
+    },
+    "北": {
+        "hanviet": "běi",
+        "pinyin": "Bắc"
+    },
+    "芝": {
+        "hanviet": "zhī",
+        "pinyin": "Chi"
+    },
+    "公": {
+        "hanviet": "gōng",
+        "pinyin": "Công"
+    },
+    "景": {
+        "hanviet": "jǐng",
+        "pinyin": "Cảnh"
+    },
+    "正": {
+        "hanviet": "zhèng",
+        "pinyin": "Chính"
+    },
+    "强": {
+        "hanviet": "qiáng",
+        "pinyin": "Cường"
+    },
+    "九": {
+        "hanviet": "jiǔ",
+        "pinyin": "Cửu"
+    },
+    "战": {
+        "hanviet": "zhàn",
+        "pinyin": "Chiến"
+    },
+    "震": {
+        "hanviet": "zhèn",
+        "pinyin": "Chấn"
+    },
+    "终": {
+        "hanviet": "zhōng",
+        "pinyin": "Chung"
+    },
+    "沼": {
+        "hanviet": "zhǎo",
+        "pinyin": "Chiểu"
+    },
+    "工": {
+        "hanviet": "gōng",
+        "pinyin": "Cung"
+    },
+    "朱": {
+        "hanviet": "zhū",
+        "pinyin": "Châu"
+    },
+    "志": {
+        "hanviet": "zhì",
+        "pinyin": "Chí"
+    },
+    "勇": {
+        "hanviet": "yǒng",
+        "pinyin": "Dũng"
+    },
+    "缘": {
+        "hanviet": "yuán",
+        "pinyin": "Duyên"
+    },
+    "育": {
+        "hanviet": "yù",
+        "pinyin": "Dục"
+    },
+    "嬴": {
+        "hanviet": "yíng",
+        "pinyin": "Doanh"
+    },
+    "艳": {
+        "hanviet": "yàn",
+        "pinyin": "Diễm"
+    },
+    "妙": {
+        "hanviet": "miào",
+        "pinyin": "Diệu"
+    },
+    "夜": {
+        "hanviet": "yè",
+        "pinyin": "Dạ"
+    },
+    "维": {
+        "hanviet": "wéi",
+        "pinyin": "Duy"
+    },
+    "蓉": {
+        "hanviet": "róng",
+        "pinyin": "Dung"
+    },
+    "吁": {
+        "hanviet": "xū",
+        "pinyin": "Dự"
+    },
+    "担": {
+        "hanviet": "dān",
+        "pinyin": "Đam"
+    },
+    "都": {
+        "hanviet": "dōu",
+        "pinyin": "Đô"
+    },
+    "恬": {
+        "hanviet": "tián",
+        "pinyin": "Điềm"
+    },
+    "大": {
+        "hanviet": "dà",
+        "pinyin": "Đại"
+    },
+    "端": {
+        "hanviet": "duān",
+        "pinyin": "Đoan"
+    },
+    "仝": {
+        "hanviet": "tóng",
+        "pinyin": "Đồng"
+    },
+    "丹": {
+        "hanviet": "dān",
+        "pinyin": "Đan"
+    },
+    "达": {
+        "hanviet": "dá",
+        "pinyin": "Đạt"
+    },
+    "錦": {
+        "hanviet": "jǐn",
+        "pinyin": "Gấm"
+    },
+    "交": {
+        "hanviet": "jiāo",
+        "pinyin": "Giao"
+    },
+    "甲": {
+        "hanviet": "jiǎ",
+        "pinyin": "Giáp"
+    },
+    "嘉": {
+        "hanviet": "jiā",
+        "pinyin": "Gia"
+    },
+    "孝": {
+        "hanviet": "xiào",
+        "pinyin": "Hiếu"
+    },
+    "友": {
+        "hanviet": "you",
+        "pinyin": "Hữu"
+    },
+    "欢": {
+        "hanviet": "huan",
+        "pinyin": "Hoan"
+    },
+    "香": {
+        "hanviet": "xiāng",
+        "pinyin": "Hương"
+    },
+    "辉": {
+        "hanviet": "hu",
+        "pinyin": "Huy"
+    },
+    "昊": {
+        "hanviet": "hào",
+        "pinyin": "Hạo"
+    },
+    "魁": {
+        "hanviet": "kuì",
+        "pinyin": "Khôi"
+    },
+    "科": {
+        "hanviet": "kē",
+        "pinyin": "Khoa"
+    },
+    "轲": {
+        "hanviet": "kē",
+        "pinyin": "Kha"
+    },
+    "啓": {
+        "hanviet": "qǐ",
+        "pinyin": "Khải"
+    },
+    "翘": {
+        "hanviet": "qiào",
+        "pinyin": "Kiều"
+    },
+    "淇": {
+        "hanviet": "qí",
+        "pinyin": "Kỳ"
+    },
+    "杰": {
+        "hanviet": "jié",
+        "pinyin": "Kiệt"
+    },
+    "卿": {
+        "hanviet": "qīng",
+        "pinyin": "Khanh"
+    },
+    "庆": {
+        "hanviet": "qìng",
+        "pinyin": "Khánh"
+    },
+    "李": {
+        "hanviet": "lǐ",
+        "pinyin": "Lý"
+    },
+    "龙": {
+        "hanviet": "lóng",
+        "pinyin": "Long"
+    },
+    "赖": {
+        "hanviet": "lài",
+        "pinyin": "Lại"
+    },
+    "伦": {
+        "hanviet": "lún",
+        "pinyin": "Luân"
+    },
+    "陸": {
+        "hanviet": "lù",
+        "pinyin": "Lục"
+    },
+    "幕": {
+        "hanviet": "mù",
+        "pinyin": "Mạc"
+    },
+    "明": {
+        "hanviet": "míng",
+        "pinyin": "Minh"
+    },
+    "南": {
+        "hanviet": "nán",
+        "pinyin": "Nam"
+    },
+    "然": {
+        "hanviet": "rán",
+        "pinyin": "Nhiên"
+    },
+    "女": {
+        "hanviet": "nǚ",
+        "pinyin": "Nữ"
+    },
+    "原": {
+        "hanviet": "yuán",
+        "pinyin": "Nguyên"
+    },
+    "宁": {
+        "hanviet": "níng",
+        "pinyin": "Ninh"
+    },
+    "如": {
+        "hanviet": "rú",
+        "pinyin": "Như"
+    },
+    "峰": {
+        "hanviet": "fēng",
+        "pinyin": "Phong"
+    },
+    "菲": {
+        "hanviet": "fēi",
+        "pinyin": "Phi"
+    },
+    "富": {
+        "hanviet": "fù",
+        "pinyin": "Phú"
+    },
+    "福": {
+        "hanviet": "fú",
+        "pinyin": "Phúc"
+    },
+    "国": {
+        "hanviet": "guó",
+        "pinyin": "Quốc"
+    },
+    "越": {
+        "hanviet": "yuè",
+        "pinyin": "Việt"
+    },
+    "问": {
+        "hanviet": "wèn",
+        "pinyin": "Vấn"
+    },
+    "伟": {
+        "hanviet": "wěi",
+        "pinyin": "Vĩ"
+    },
+    "微": {
+        "hanviet": "wéi",
+        "pinyin": "Vi"
+    }
+}

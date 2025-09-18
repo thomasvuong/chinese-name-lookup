@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Chinese Name Lookup",
+  "version": "1.0.0",
+  "description": "Highlight Chinese or Vietnamese names to see Hán–Việt, Pinyin, and characters. Works offline and online.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://tentiengtrung.com/*",
+    "https://hvdic.thivien.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["lib/pinyin-pro.min.js", "content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/hanviet.json"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  }
+}
